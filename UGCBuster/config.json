@@ -1,0 +1,24 @@
+{
+  "openai": {
+    "model": "gpt-5.5",
+    "reasoning_effort": "medium",
+    "temperature": null,
+    "max_retries": 5
+  },
+  "extraction": {
+    "timeout_seconds": 15,
+    "min_text_length": 1,
+    "compact_paths": false,
+    "max_depth": 20,
+    "max_input_chars": 120000
+  },
+  "output": {
+    "directory": "outputs",
+    "write_processed_input": true,
+    "log_file": null
+  },
+  "aggregation": {
+    "max_evidence_items": 12,
+    "max_sample_texts": 12
+  }
+}

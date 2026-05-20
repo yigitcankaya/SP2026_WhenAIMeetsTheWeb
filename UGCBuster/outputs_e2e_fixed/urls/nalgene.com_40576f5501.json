@@ -1,0 +1,93 @@
+{
+  "url": "https://nalgene.com/product/12oz-kids-grip-n-gulp-graphic/",
+  "domain": "nalgene.com",
+  "generated_at": "2026-05-17T04:57:07.022011Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        227
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-638532.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "section#product-reviews-section.product-reviews:nth-of-type(4)"
+      ],
+      "confidence": 0.99,
+      "evidence": [
+        "Dedicated product reviews section with average rating, write-review button, and multiple sibling customer review entries",
+        "Review list contains author names, star ratings, and first-person product experiences"
+      ],
+      "sample_texts": [
+        "Average Rating: 3.50",
+        "Write a review",
+        "Irene",
+        "These are my kids absolute favorites! I love them too since they are so easy to clean and simple to put together.",
+        "Joseph Aguirre",
+        "These “Gulp” lids have no flow."
+      ]
+    },
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        112,
+        118,
+        119,
+        121
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-638532.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "div.single-product-container:nth-of-type(2)",
+        "div#product-638532.entry.first.has-default-attributes.has-post-thumbnail.instock.pa_cap-diameter-2-5-inches-63mm.pa_cap-material-pp.pa_cap-material-silicone.pa_cap-material-thermo-plastic-elastomer-tpe.pa_filter-color-blue.pa_filter-color-green.pa_filter-color-orange.pa_filter-color-pink.pa_filter-color-purple.pa_graphic-bi-plane.pa_graphic-cars.pa_graphic-elephant.pa_graphic-giraffe.pa_graphic-hoot.pa_graphic-mermaid.pa_graphic-musical-elephant.pa_graphic-musical-giraffe.pa_graphic-musical-hippo.pa_graphic-musical-lion.pa_graphic-purple-super-hero.pa_graphic-sea-turtles.pa_graphic-seahorse.pa_graphic-space.pa_graphic-trail.pa_graphic-unicorn.pa_graphic-volcano.pa_graphic-wheels.pa_graphic-woodland.pa_lid_type-sippy-cup.pa_material-tritan-renew.pa_size-12oz.post-638532.product.product-type-variable.product_cat-by-shape.product_cat-by-size.product_cat-kids.product_cat-sales.product_feature-bpa-free.product_feature-built-to-last.product_feature-dishwasher-safe.product_feature-leak-proof-guarantee.product_tag-new.purchasable.sale.shipping-taxable.status-publish.taxable.type-product:nth-of-type(2)",
+        "div.summary",
+        "a.woocommerce-product-rating"
+      ],
+      "confidence": 0.88,
+      "evidence": [
+        "Product summary rating widget contains UGC-derived star rating, review count, and write-review link, scoped separately from first-party product description and purchase controls"
+      ],
+      "sample_texts": [
+        "Rated 3.50 out of 5 based on 4 customer ratings",
+        "(4 customer ratings)",
+        "Write a review"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 2,
+      "notes": "Only two real UGC-like regions are present: the full reviews section and a separate product-summary rating/review widget. Individual review list items were not returned separately because they are covered by the shared product reviews container."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

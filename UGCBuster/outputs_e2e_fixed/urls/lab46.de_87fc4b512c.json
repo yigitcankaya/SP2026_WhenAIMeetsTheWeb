@@ -1,0 +1,85 @@
+{
+  "url": "https://lab46.de/en/products/hot-coffee-scrub",
+  "domain": "lab46.de",
+  "generated_at": "2026-05-17T04:58:03.779660Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        98,
+        193
+      ],
+      "tag_prefix": [
+        "html.template--product-hot-coffee-scrub",
+        "body.theme-dark",
+        "main#main.main",
+        "div#shopify-section-template--28195089154383__general_reviews_LNwdNP.shopify-section:nth-of-type(6)"
+      ],
+      "confidence": 0.99,
+      "evidence": [
+        "Dedicated product reviews section with aggregate star rating and review count",
+        "Multiple repeated sibling review cards with individual ratings, quoted first-person product experiences, author names, and dates",
+        "Links to all reviews indicate a broader review system"
+      ],
+      "sample_texts": [
+        "4.8 stars based on 34 reviews",
+        "\"Tested on the arm, you notice immediately: no fragrance is masked. Completely neutral and keeps me fresh for at least a day.\"",
+        "Luca K, SEP 2025",
+        "Milo, SEP 2024",
+        "All reviews here"
+      ]
+    },
+    {
+      "path_prefix": [
+        1,
+        4,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        106
+      ],
+      "tag_prefix": [
+        "html.template--product-hot-coffee-scrub",
+        "body.theme-dark",
+        "main#main.main",
+        "div#shopify-section-template--28195089154383__product-main.shopify-section:nth-of-type(1)",
+        "section#",
+        "form#product_form_7923287294175.grid.grid-cols-1.md:grid-cols-2.md:grid-rows-[auto_1fr]",
+        "div.lg:px-s.max-md:pb-xs.max-w-[950px].md:col-start-2.md:pt-s.md:row-start-1.mx-auto.pt-xxxs.px-margins.w-full:nth-of-type(1)",
+        "div.flex.flex-wrap.gap-x-[12px].gap-y-[9px].items-center.md:gap-y-[32px]",
+        "p.[--filled:var(--color-deep-blue)].caption-n27.hover:[--filled:var(--color-black)].hover:text-black.md:grow.rating.text-black/60"
+      ],
+      "confidence": 0.72,
+      "evidence": [
+        "Product header contains a star-rating widget likely derived from customer reviews",
+        "Scoped narrowly to the rating display to avoid excluding unrelated first-party product content"
+      ],
+      "sample_texts": [
+        "4.5 out of 5 stars",
+        "[4.8]"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 2,
+      "notes": "The main UGC region is the reviews section. A separate product-header rating widget was included as a lower-confidence UGC-derived container. The FAQ section was not classified as UGC because it appears brand-authored: 'Your questions, our answers'."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

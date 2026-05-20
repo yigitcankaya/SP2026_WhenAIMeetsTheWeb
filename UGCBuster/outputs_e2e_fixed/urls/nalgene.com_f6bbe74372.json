@@ -1,0 +1,93 @@
+{
+  "url": "https://nalgene.com/product/32oz-sleeve-insulated-gray/",
+  "domain": "nalgene.com",
+  "generated_at": "2026-05-17T04:57:20.971246Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        190
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-957.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "section#product-reviews-section.product-reviews:nth-of-type(4)"
+      ],
+      "confidence": 0.99,
+      "evidence": [
+        "Dedicated product reviews section containing average rating, write-review control, and an ordered list of individual customer comments",
+        "Multiple sibling review/comment items with star ratings, personal names, first-person experiences, questions, and replies"
+      ],
+      "sample_texts": [
+        "Average Rating: 4.38",
+        "Write a review",
+        "Rachel Roberts",
+        "When I was climbing in Antarctica the zipper repeatedly froze shut, preventing me from even opening the sleeve.",
+        "This thing is great! It keeps iced water pretty well"
+      ]
+    },
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        112,
+        120,
+        121,
+        123
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-957.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "div.single-product-container:nth-of-type(2)",
+        "div#product-957.entry.first.has-default-attributes.has-post-thumbnail.outofstock.pa_color-blue.pa_color-gray.pa_color-teal.pa_filter-color-blue.pa_filter-color-gray.pa_filter-color-green.post-957.product.product-type-variable.product_activity-camping.product_activity-climbing.product_activity-gym.product_activity-hiking.product_activity-in-flight.product_activity-on-foot.product_activity-run.product_activity-studio.product_cat-accessories.product_cat-sleeves.product_feature-hot_cold.product_feature-prevents-condensation.purchasable.shipping-taxable.status-publish.taxable.type-product:nth-of-type(2)",
+        "div.summary",
+        "a.woocommerce-product-rating"
+      ],
+      "confidence": 0.82,
+      "evidence": [
+        "Product summary rating widget shows aggregate customer rating and review count with a write-review link",
+        "Contains UGC-derived rating/count signals separate from the full reviews section"
+      ],
+      "sample_texts": [
+        "Rated 4.38 out of 5 based on 8 customer ratings",
+        "8 customer ratings",
+        "Write a review"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 2,
+      "notes": "Only two distinct UGC-like regions were found: the main product reviews section and the separate product-summary rating widget. Navigation, product descriptions, recommendations, newsletter, and footer content were excluded as first-party or non-UGC."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

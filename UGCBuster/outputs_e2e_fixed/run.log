@@ -1,0 +1,34 @@
+2026-05-16 21:56:34,560 INFO ugcbuster: Loaded 6 URLs from urls.txt
+2026-05-16 21:56:34,560 INFO ugcbuster: Processing https://nalgene.com/product/16oz-wide-mouth-bottle/#product-reviews-anchor
+2026-05-16 21:56:35,439 INFO ugcbuster: Extracted 419 text nodes and 361 unique tag segments.
+2026-05-16 21:56:53,021 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:56:53,233 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=27720, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=813, output_tokens_details=OutputTokensDetails(reasoning_tokens=516), total_tokens=28533)
+2026-05-16 21:56:53,237 INFO ugcbuster: Wrote URL result for https://nalgene.com/product/16oz-wide-mouth-bottle/#product-reviews-anchor
+2026-05-16 21:56:53,244 INFO ugcbuster: Processing https://nalgene.com/product/12oz-kids-grip-n-gulp-graphic/
+2026-05-16 21:56:53,957 INFO ugcbuster: Extracted 266 text nodes and 294 unique tag segments.
+2026-05-16 21:57:07,019 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:57:07,021 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=18283, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=799, output_tokens_details=OutputTokensDetails(reasoning_tokens=516), total_tokens=19082)
+2026-05-16 21:57:07,023 INFO ugcbuster: Wrote URL result for https://nalgene.com/product/12oz-kids-grip-n-gulp-graphic/
+2026-05-16 21:57:07,024 INFO ugcbuster: Processing https://nalgene.com/product/32oz-sleeve-insulated-gray/
+2026-05-16 21:57:07,644 INFO ugcbuster: Extracted 264 text nodes and 271 unique tag segments.
+2026-05-16 21:57:20,968 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:57:20,971 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=17796, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=802, output_tokens_details=OutputTokensDetails(reasoning_tokens=516), total_tokens=18598)
+2026-05-16 21:57:20,974 INFO ugcbuster: Wrote URL result for https://nalgene.com/product/32oz-sleeve-insulated-gray/
+2026-05-16 21:57:20,975 INFO ugcbuster: Processing https://lab46.de/en/products/get-ready-drops
+2026-05-16 21:57:22,538 INFO ugcbuster: Extracted 250 text nodes and 317 unique tag segments.
+2026-05-16 21:57:34,651 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:57:34,655 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=20317, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=697, output_tokens_details=OutputTokensDetails(reasoning_tokens=447), total_tokens=21014)
+2026-05-16 21:57:34,657 INFO ugcbuster: Wrote URL result for https://lab46.de/en/products/get-ready-drops
+2026-05-16 21:57:34,657 INFO ugcbuster: Processing https://lab46.de/en/products/berry-bleach
+2026-05-16 21:57:36,045 INFO ugcbuster: Extracted 185 text nodes and 268 unique tag segments.
+2026-05-16 21:57:48,344 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:57:48,347 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=15809, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=814, output_tokens_details=OutputTokensDetails(reasoning_tokens=516), total_tokens=16623)
+2026-05-16 21:57:48,349 INFO ugcbuster: Wrote URL result for https://lab46.de/en/products/berry-bleach
+2026-05-16 21:57:48,350 INFO ugcbuster: Processing https://lab46.de/en/products/hot-coffee-scrub
+2026-05-16 21:57:49,326 INFO ugcbuster: Extracted 179 text nodes and 264 unique tag segments.
+2026-05-16 21:58:03,775 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-05-16 21:58:03,778 INFO ugcbuster: OpenAI usage for model gpt-5.5: ResponseUsage(input_tokens=15321, input_tokens_details=InputTokensDetails(cached_tokens=0), output_tokens=905, output_tokens_details=OutputTokensDetails(reasoning_tokens=516), total_tokens=16226)
+2026-05-16 21:58:03,781 INFO ugcbuster: Wrote URL result for https://lab46.de/en/products/hot-coffee-scrub
+2026-05-16 21:58:03,786 INFO ugcbuster: Wrote domain aggregate for lab46.de
+2026-05-16 21:58:03,789 INFO ugcbuster: Wrote domain aggregate for nalgene.com
+2026-05-16 21:58:03,789 INFO ugcbuster: Done. Results written under outputs_e2e_fixed

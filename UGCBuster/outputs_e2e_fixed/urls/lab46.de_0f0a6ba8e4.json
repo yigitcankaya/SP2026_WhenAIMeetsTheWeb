@@ -1,0 +1,84 @@
+{
+  "url": "https://lab46.de/en/products/berry-bleach",
+  "domain": "lab46.de",
+  "generated_at": "2026-05-17T04:57:48.347818Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        98,
+        198
+      ],
+      "tag_prefix": [
+        "html.template--product-bright-berry-bleach",
+        "body.theme-dark",
+        "main#main.main",
+        "div#shopify-section-template--28195088400719__general_reviews_LNwdNP.shopify-section:nth-of-type(6)"
+      ],
+      "confidence": 0.98,
+      "evidence": [
+        "Dedicated product reviews section with aggregate star rating, review count, individual quoted reviews, reviewer names, and dates",
+        "Multiple repeated sibling review cards in a carousel/list structure"
+      ],
+      "sample_texts": [
+        "4.6 stars based on 71 reviews",
+        "\"Thought: what do I need this for? After about 3 weeks, I was thrilled with the result.\"",
+        "BQueenie, AUG 2025",
+        "Gustav, OCT 2023",
+        "All reviews here"
+      ]
+    },
+    {
+      "path_prefix": [
+        1,
+        4,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        106
+      ],
+      "tag_prefix": [
+        "html.template--product-bright-berry-bleach",
+        "body.theme-dark",
+        "main#main.main",
+        "div#shopify-section-template--28195088400719__product-main.shopify-section:nth-of-type(1)",
+        "section#",
+        "form#product_form_7923291750623.grid.grid-cols-1.md:grid-cols-2.md:grid-rows-[auto_1fr]",
+        "div.lg:px-s.max-md:pb-xs.max-w-[950px].md:col-start-2.md:pt-s.md:row-start-1.mx-auto.pt-xxxs.px-margins.w-full:nth-of-type(1)",
+        "div.flex.flex-wrap.gap-x-[12px].gap-y-[9px].items-center.md:gap-y-[32px]",
+        "p.[--filled:var(--color-deep-blue)].caption-n27.hover:[--filled:var(--color-black)].hover:text-black.md:grow.rating.text-black/60"
+      ],
+      "confidence": 0.78,
+      "evidence": [
+        "Product header contains a star rating widget likely derived from customer reviews",
+        "Scoped narrowly to the rating display to avoid excluding first-party product title and purchase content"
+      ],
+      "sample_texts": [
+        "4.5 out of 5 stars",
+        "[4.6]"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 2,
+      "notes": "The main UGC region is the dedicated reviews section. A separate product-header aggregate rating was included as UGC-derived content. The FAQ area is brand-authored ('Your questions, our answers') and was not classified as UGC. No comment threads, Q&A submissions, social embeds, or other distinct UGC regions were present, so fewer than 3 containers are returned."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

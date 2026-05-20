@@ -1,0 +1,9 @@
+plugin_name,search_string
+ai-engine,mwai_chatbot-js OR plugins/ai-engine
+chatbase,chatbase.co/embed OR chatbase.co/chatbot-iframe OR plugins/chatbase
+kognetiks,plugins/chatbot-chatgpt OR chatbot-chatgpt-local.js OR chatbot-chatgpt-local-js
+chatbot,<!-- Start of ChatBot (www.chatbot.com) code -->
+fastbots,app.fastbots.ai/embed
+socialintents,socialintents.com/api/chat OR chat.socialintents.com/c/chat
+botpenguin,botpenguin.com/botpenguin.js OR botpenguin.com/website-bot.js
+webagent,webagent.ai/api/chatbot

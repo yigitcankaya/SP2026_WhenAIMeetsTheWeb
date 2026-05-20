@@ -1,0 +1,91 @@
+{
+  "url": "https://nalgene.com/product/16oz-wide-mouth-bottle/#product-reviews-anchor",
+  "domain": "nalgene.com",
+  "generated_at": "2026-05-17T04:56:53.234691Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        276
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-543502.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "section#product-reviews-section.product-reviews:nth-of-type(4)"
+      ],
+      "confidence": 0.99,
+      "evidence": [
+        "Dedicated product reviews section containing average rating, write-review control, an ordered comment list, repeated individual review items, author names, star ratings, first-person product experiences, and threaded replies."
+      ],
+      "sample_texts": [
+        "Average Rating: 4.17",
+        "Write a review",
+        "John Casteel",
+        "16 oz is my favorite size for a travel bottle but another vote to develop a splash guard for the 16 oz wide mouth.",
+        "Rated 5 out of 5"
+      ]
+    },
+    {
+      "path_prefix": [
+        1,
+        4,
+        12,
+        109,
+        110,
+        111,
+        112,
+        118,
+        119,
+        121
+      ],
+      "tag_prefix": [
+        "html",
+        "body.content-sidebar.genesis-breadcrumbs-hidden.has-vital-theme-modifications.iconic-woothumbs-nalgene-twenty-twenty.postid-543502.product-template-default.single.single-product.theme-genesis.vtlmb-message-bar.woo-variation-swatches.woocommerce.woocommerce-no-js.woocommerce-page.wp-child-theme-nalgene-twentytwenty.wp-singular.wp-theme-genesis.wvs-behavior-blur.wvs-show-label.wvs-theme-nalgene-twentytwenty.wvs-tooltip",
+        "div.site-container:nth-of-type(2)",
+        "div.site-inner:nth-of-type(2)",
+        "div.content-sidebar-wrap:nth-of-type(1)",
+        "main.content",
+        "div.single-product-container:nth-of-type(2)",
+        "div#product-543502.entry.first.has-default-attributes.has-post-thumbnail.instock.pa_color-amethyst.pa_color-aubergine.pa_color-blue.pa_color-butter.pa_color-cerulean.pa_color-cherry-blossom.pa_color-clear.pa_color-clementine.pa_color-cornflower.pa_color-cosmo.pa_color-cotton.pa_color-denim.pa_color-eggplant.pa_color-electric-magenta.pa_color-gray.pa_color-jade.pa_color-laker.pa_color-marmalade.pa_color-melon-ball.pa_color-mocha.pa_color-olive.pa_color-pastel-green.pa_color-pear.pa_color-pomegranate.pa_color-purple.pa_color-spring-green.pa_color-surfer.pa_color-teal.pa_color-trout-green.pa_color-violet.pa_color-woodsman.pa_country-of-origin-usa.pa_filter-color-blue.pa_filter-color-brown.pa_filter-color-clear.pa_filter-color-gray.pa_filter-color-green.pa_filter-color-orange.pa_filter-color-pink.pa_filter-color-red.pa_filter-color-white.pa_filter-color-yellow.pa_lid_type-wide-mouth.pa_size-16oz.post-543502.product.product-type-variable.product_cat-bottles.product_cat-everyday.product_cat-kids.product_cat-outdoors.product_tag-new.purchasable.shipping-taxable.status-publish.taxable.type-product:nth-of-type(2)",
+        "div.summary",
+        "a.woocommerce-product-rating"
+      ],
+      "confidence": 0.86,
+      "evidence": [
+        "Product-summary review widget with aggregate customer rating, review count, and write-review link; it is separate from the full reviews section and precisely scoped to review-derived content."
+      ],
+      "sample_texts": [
+        "Rated 4.17 out of 5 based on 12 customer ratings",
+        "12 customer ratings",
+        "Write a review"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 2,
+      "notes": "The main UGC region is the product reviews section. A separate top-of-product rating/review widget was also included because it contains review-derived rating/count and write-review text. Other repeated product recommendation, navigation, newsletter, and footer regions are first-party ecommerce content, not UGC."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

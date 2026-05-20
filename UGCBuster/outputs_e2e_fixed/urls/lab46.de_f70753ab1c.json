@@ -1,0 +1,54 @@
+{
+  "url": "https://lab46.de/en/products/get-ready-drops",
+  "domain": "lab46.de",
+  "generated_at": "2026-05-17T04:57:34.655464Z",
+  "containers": [
+    {
+      "path_prefix": [
+        1,
+        4,
+        98,
+        245,
+        246
+      ],
+      "tag_prefix": [
+        "html.template--product-get-ready-drops",
+        "body.theme-dark",
+        "main#main.main",
+        "div#shopify-section-template--28195088990543__general_reviews_LNwdNP.shopify-section:nth-of-type(8)",
+        "section#reviews.bg-slight-grey/24.flex.flex-col.items-center.overflow-clip.pt-xxl.px-margins.relative"
+      ],
+      "confidence": 0.98,
+      "evidence": [
+        "Dedicated product reviews section with aggregate star rating and review count",
+        "Contains repeated sibling review cards with star ratings, quoted first-person experiences, author names, and dates",
+        "Includes links/buttons for viewing all reviews"
+      ],
+      "sample_texts": [
+        "4.7 stars based on 215 reviews",
+        "\"Have been taking them for several months, was skeptical at first but was taught better\"",
+        "Tim, Mar 2025",
+        "\"My husband and I are very happy with the capsules. It has really enriched our love life\"",
+        "All reviews here"
+      ]
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 1,
+    "llm_meta": {
+      "language_guess": "en",
+      "found_count": 1,
+      "notes": "Only one distinct UGC-like region was found: the reviews/testimonials section. Other rating snippets near the product title and navigation appear to be aggregate links or first-party product UI rather than separate UGC containers."
+    },
+    "model": "gpt-5.5",
+    "input_truncated": false,
+    "extraction": {
+      "timeout_seconds": 15,
+      "min_text_length": 1,
+      "compact_paths": false,
+      "max_depth": 20,
+      "max_input_chars": 120000
+    }
+  }
+}

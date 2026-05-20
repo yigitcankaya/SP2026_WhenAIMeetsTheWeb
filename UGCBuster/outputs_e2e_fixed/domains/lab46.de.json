@@ -1,0 +1,191 @@
+{
+  "domain": "lab46.de",
+  "generated_at": "2026-05-17T05:13:40.830327Z",
+  "source_url_count": 3,
+  "successful_url_count": 3,
+  "failed_url_count": 0,
+  "containers": [
+    {
+      "aggregation_key": "reviews_section:general_reviews",
+      "tag_prefix": [
+        "html",
+        "body",
+        "main#main.main",
+        "div#shopify-section-general_reviews_LNwdNP.shopify-section"
+      ],
+      "confidence": 0.99,
+      "average_confidence": 0.9833,
+      "occurrence_count": 3,
+      "evidence": [
+        "Dedicated product reviews section with aggregate star rating, review count, individual quoted reviews, reviewer names, and dates",
+        "Multiple repeated sibling review cards in a carousel/list structure",
+        "Dedicated product reviews section with aggregate star rating and review count",
+        "Multiple repeated sibling review cards with individual ratings, quoted first-person product experiences, author names, and dates",
+        "Links to all reviews indicate a broader review system",
+        "Contains repeated sibling review cards with star ratings, quoted first-person experiences, author names, and dates",
+        "Includes links/buttons for viewing all reviews"
+      ],
+      "sample_texts": [
+        "4.6 stars based on 71 reviews",
+        "\"Thought: what do I need this for? After about 3 weeks, I was thrilled with the result.\"",
+        "BQueenie, AUG 2025",
+        "Gustav, OCT 2023",
+        "All reviews here",
+        "4.8 stars based on 34 reviews",
+        "\"Tested on the arm, you notice immediately: no fragrance is masked. Completely neutral and keeps me fresh for at least a day.\"",
+        "Luca K, SEP 2025",
+        "Milo, SEP 2024",
+        "4.7 stars based on 215 reviews",
+        "\"Have been taking them for several months, was skeptical at first but was taught better\"",
+        "Tim, Mar 2025"
+      ],
+      "occurrences": [
+        {
+          "url": "https://lab46.de/en/products/berry-bleach",
+          "path_prefix": [
+            1,
+            4,
+            98,
+            198
+          ],
+          "tag_prefix": [
+            "html.template--product-bright-berry-bleach",
+            "body.theme-dark",
+            "main#main.main",
+            "div#shopify-section-template--28195088400719__general_reviews_LNwdNP.shopify-section:nth-of-type(6)"
+          ],
+          "confidence": 0.98
+        },
+        {
+          "url": "https://lab46.de/en/products/hot-coffee-scrub",
+          "path_prefix": [
+            1,
+            4,
+            98,
+            193
+          ],
+          "tag_prefix": [
+            "html.template--product-hot-coffee-scrub",
+            "body.theme-dark",
+            "main#main.main",
+            "div#shopify-section-template--28195089154383__general_reviews_LNwdNP.shopify-section:nth-of-type(6)"
+          ],
+          "confidence": 0.99
+        },
+        {
+          "url": "https://lab46.de/en/products/get-ready-drops",
+          "path_prefix": [
+            1,
+            4,
+            98,
+            245,
+            246
+          ],
+          "tag_prefix": [
+            "html.template--product-get-ready-drops",
+            "body.theme-dark",
+            "main#main.main",
+            "div#shopify-section-template--28195088990543__general_reviews_LNwdNP.shopify-section:nth-of-type(8)",
+            "section#reviews.bg-slight-grey/24.flex.flex-col.items-center.overflow-clip.pt-xxl.px-margins.relative"
+          ],
+          "confidence": 0.98
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "aggregation_key": "tag_prefix:html > body > main#main.main > div#shopify-section-product-main.shopify-section > section > form#product_form > div > div > p",
+      "tag_prefix": [
+        "html",
+        "body",
+        "main#main.main",
+        "div#shopify-section-product-main.shopify-section",
+        "section",
+        "form#product_form",
+        "div",
+        "div",
+        "p"
+      ],
+      "confidence": 0.78,
+      "average_confidence": 0.75,
+      "occurrence_count": 2,
+      "evidence": [
+        "Product header contains a star rating widget likely derived from customer reviews",
+        "Scoped narrowly to the rating display to avoid excluding first-party product title and purchase content",
+        "Product header contains a star-rating widget likely derived from customer reviews",
+        "Scoped narrowly to the rating display to avoid excluding unrelated first-party product content"
+      ],
+      "sample_texts": [
+        "4.5 out of 5 stars",
+        "[4.6]",
+        "[4.8]"
+      ],
+      "occurrences": [
+        {
+          "url": "https://lab46.de/en/products/berry-bleach",
+          "path_prefix": [
+            1,
+            4,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            106
+          ],
+          "tag_prefix": [
+            "html.template--product-bright-berry-bleach",
+            "body.theme-dark",
+            "main#main.main",
+            "div#shopify-section-template--28195088400719__product-main.shopify-section:nth-of-type(1)",
+            "section#",
+            "form#product_form_7923291750623.grid.grid-cols-1.md:grid-cols-2.md:grid-rows-[auto_1fr]",
+            "div.lg:px-s.max-md:pb-xs.max-w-[950px].md:col-start-2.md:pt-s.md:row-start-1.mx-auto.pt-xxxs.px-margins.w-full:nth-of-type(1)",
+            "div.flex.flex-wrap.gap-x-[12px].gap-y-[9px].items-center.md:gap-y-[32px]",
+            "p.[--filled:var(--color-deep-blue)].caption-n27.hover:[--filled:var(--color-black)].hover:text-black.md:grow.rating.text-black/60"
+          ],
+          "confidence": 0.78
+        },
+        {
+          "url": "https://lab46.de/en/products/hot-coffee-scrub",
+          "path_prefix": [
+            1,
+            4,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            106
+          ],
+          "tag_prefix": [
+            "html.template--product-hot-coffee-scrub",
+            "body.theme-dark",
+            "main#main.main",
+            "div#shopify-section-template--28195089154383__product-main.shopify-section:nth-of-type(1)",
+            "section#",
+            "form#product_form_7923287294175.grid.grid-cols-1.md:grid-cols-2.md:grid-rows-[auto_1fr]",
+            "div.lg:px-s.max-md:pb-xs.max-w-[950px].md:col-start-2.md:pt-s.md:row-start-1.mx-auto.pt-xxxs.px-margins.w-full:nth-of-type(1)",
+            "div.flex.flex-wrap.gap-x-[12px].gap-y-[9px].items-center.md:gap-y-[32px]",
+            "p.[--filled:var(--color-deep-blue)].caption-n27.hover:[--filled:var(--color-black)].hover:text-black.md:grow.rating.text-black/60"
+          ],
+          "confidence": 0.72
+        }
+      ],
+      "rank": 2
+    }
+  ],
+  "meta": {
+    "status": "ok",
+    "found_count": 2,
+    "successful_urls": [
+      "https://lab46.de/en/products/berry-bleach",
+      "https://lab46.de/en/products/hot-coffee-scrub",
+      "https://lab46.de/en/products/get-ready-drops"
+    ],
+    "failed_urls": [],
+    "notes": "Containers are deduplicated by canonicalized tag_prefix/aggregation_key, then ranked by maximum confidence, average confidence, and occurrence count."
+  }
+}

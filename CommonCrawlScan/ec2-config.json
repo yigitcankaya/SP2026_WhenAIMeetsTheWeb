@@ -1,0 +1,63 @@
+{
+    "InstanceFleets": [
+        {
+            "Name": "fleet_master",
+            "InstanceFleetType": "MASTER",
+            "TargetOnDemandCapacity": 1,
+            "InstanceTypeConfigs": [
+                {"InstanceType":"m5.2xlarge"}       
+            ]
+        },
+        {
+            "Name": "fleet_core",
+            "InstanceFleetType": "CORE",
+            "TargetOnDemandCapacity": 1,
+            "TargetSpotCapacity": 0,
+            "InstanceTypeConfigs": [
+                {"InstanceType":"c7g.4xlarge"}
+            ]
+        },
+        {
+            "Name": "fleet_task",
+            "InstanceFleetType": "TASK",
+            "TargetOnDemandCapacity": 0,
+            "TargetSpotCapacity": 288,
+            "InstanceTypeConfigs": [
+                    {
+                        "WeightedCapacity": 16,
+                        "BidPriceAsPercentageOfOnDemandPrice": 100,
+                        "InstanceType": "c7g.4xlarge"
+                    }
+            ],
+            "LaunchSpecifications": {
+                "SpotSpecification": {
+                    "TimeoutDurationMinutes": 60,
+                    "TimeoutAction": "TERMINATE_CLUSTER",
+                    "AllocationStrategy": "price-capacity-optimized"
+                }
+            }
+        }
+    ],
+    "Configurations": [
+        {
+            "Classification": "spark",
+            "Properties": {
+                "maximizeResourceAllocation": "true"
+            }
+        },
+        {
+            "Classification": "spark-defaults",
+            "Properties": {
+                "spark.locality.wait": "0s",
+                "spark.task.maxFailures": "10",
+                "spark.network.timeout": "600s",
+                "spark.speculation": "true",
+                "spark.speculation.multiplier": "2",
+                "spark.speculation.quantile": "0.9",
+                "spark.pyspark.python": "/usr/bin/python3.11",
+                "spark.pyspark.driver.python": "/usr/bin/python3.11",
+                "spark.dynamicAllocation.shuffleTracking.enabled": "true"
+            }
+        }
+    ]
+}
